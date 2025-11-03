@@ -1,0 +1,217 @@
+/* sm */
+@media screen and (min-width: 567px) {
+    .sm-25{
+        width: 25%;
+    }
+    .sm-33{
+        width: 33.333%;
+    }
+    .sm-50{
+        width: 50%;
+    }
+    .sm-100{
+        width: 100%;
+    }
+    .FRESH-CONTENT{
+    display: block;
+    }
+.row-home h1{
+    font-size: 72px;
+    }
+.links-meet li{
+    width: 20%;
+}
+.text-card{
+    margin-left: 20px;
+}
+.kalam{
+    width: 70%;
+}
+}
+/* md */
+@media screen and (min-width: 768px) {
+    
+    .md-25{
+        width: 25%;
+    }
+    .md-33{
+        width: 33.333%;
+    }
+    .md-50{
+        width: 50%;
+    }
+    .md-100{
+        width: 100%;
+    }
+    .details-card{
+        display: flex;
+        /* flex-direction: column; */
+        justify-content: space-between;
+    }
+    .media{
+        display: flex;
+        justify-content: space-between;
+        margin-top: 50px;
+    }
+    .NEWSLETTER{
+        margin-left: 20px;
+    }
+    .kalam{
+    width: 60%;
+}
+}
+/* lg */
+@media screen and (min-width: 992px) {
+    .lg-25{
+        width: 25%;
+    }
+    .lg-33{
+        width: 33.333%;
+    }
+    .lg-50{
+        width: 50%;
+    }
+    .lg-100{
+        width: 100%;
+    }
+     .LATEST-ARTICLES .container{
+     
+        display: flex;
+        justify-content: space-between;
+     }
+     .all-card-meet{
+        display: flex;
+        justify-content: space-between;
+     }
+     .links-meet li{
+        width: 30%;
+     }
+      .section4{
+        display: flex;
+        justify-content: space-between;
+      }
+      .p-become p{
+        line-height: 32.5px;
+        font-weight: 600;
+      }
+      .BECOME-PART{
+            width: 584px;
+      }
+      .WHAT-REBELS{
+    width: 580px;
+      }
+      .header-become{
+         font-size: 36px;
+      }
+      .all-footer{
+        display: flex;
+        justify-content: space-between;
+      }
+      .all-card{
+        width: 380px;
+        margin-left: 20px;
+      }
+      .CATEGORIES{
+        margin-inline: 50px;
+      }  
+}
+/* xl */
+@media screen and (min-width: 1200px) {
+    .xl-25{
+        width: 25%;
+    }
+    .xl-33{
+        width: 33.333%;
+    }
+    .xl-40{
+        width: 40%;
+    }
+    .xl-50{
+        width: 50%;
+    }
+    .xl-100{
+        width: 100%;
+    }
+    .card-LATEST-ARTICLES{
+        display: flex;
+        justify-content: space-between;
+    }
+    .image{
+        transform: rotate(4deg);
+    }
+     .h4-card{
+    
+    width: 530px;
+     }
+     .first{
+        width: 810px;
+     }
+     /* .content-home{
+        display: flex;
+        justify-content: space-between;
+     } */
+     .row-home{
+        width: 576px;
+     }
+     .content-home{
+        display: flex;
+        justify-content: space-between;
+     }
+     .card-meet{
+        width: 388px;
+     }
+     .CATEGORIES{
+        margin-top: 0;
+     }
+     .NEWSLETTER{
+        margin-top: 0;
+     }
+     .footer{
+        padding-top: 50px;
+     }
+     .service{
+        display: flex;
+        justify-content: space-between;
+
+     }
+     .Review{
+        width: 35%;
+     }
+     .POLICY{
+        width: 30%;
+        margin: 0;
+     }
+}
+/* xxl */
+@media screen and (min-width: 1400px) {
+    .xxl-25{
+        width: 25%;
+    }
+    .xxl-33{
+        width: 33.333%;
+    }
+    .xxl-50{
+        width: 50%;
+    }
+    .xxl-100{
+        width: 100%;
+    }
+    .links-navbar{
+        display: block;
+    }
+    .subscribe-navbar{
+        display: block;
+    }
+    .container{
+        width: 85%;
+    }
+    /* .row-home .button-black button{
+        padding: 30px;
+    }
+    .row-home .button-white button{
+        padding: 30px;
+    } */
+    .elsaker{
+    display: none;
+}
+}
